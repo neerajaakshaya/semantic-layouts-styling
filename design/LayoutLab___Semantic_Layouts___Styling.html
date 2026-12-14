@@ -1,0 +1,1101 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LayoutLab – Semantic Layouts &amp; Styling</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="58c7f341708a5278===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#131B2E',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D2D9F4',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EAEDFF',
+        'light-surface-container-high': '#E2E7FF',
+        'light-surface-container-highest': '#DAE2FD',
+        'light-on-surface': '#131B2E',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#283044',
+        'light-inverse-on-surface': '#EEF0FF',
+        'light-inverse-primary': '#B4C5FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1326',
+        'dark-on-background': '#DAE2FD',
+        'dark-surface': '#0B1326',
+        'dark-surface-dim': '#0B1326',
+        'dark-surface-bright': '#31394D',
+        'dark-surface-container-lowest': '#060E20',
+        'dark-surface-container-low': '#131B2E',
+        'dark-surface-container': '#171F33',
+        'dark-surface-container-high': '#222A3D',
+        'dark-surface-container-highest': '#2D3449',
+        'dark-on-surface': '#DAE2FD',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#DAE2FD',
+        'dark-inverse-on-surface': '#283044',
+        'dark-inverse-primary': '#0053DB',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#004AC6"></rect>
+            <rect x="6" y="7" width="20" height="5" rx="2" fill="#FFFFFF"></rect>
+            <rect x="6" y="14" width="9" height="11" rx="2" fill="#B4C5FF"></rect>
+            <rect x="17" y="14" width="9" height="11" rx="2" fill="#8A4CFC"></rect>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">LayoutLab</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#semantic-html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Features</a>
+          <a href="#flexbox" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Layouts</a>
+          <a href="#typography" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Typography</a>
+          <a href="#code-examples" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Examples</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#flexbox" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Explore Layouts</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Responsive Mobile Navigation Menu -->
+      <nav id="mobile-nav-menu" aria-label="Mobile navigation" hidden class="md:hidden bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#home" class="mobile-nav-link px-gutter-sm py-2 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low" data-design-text-token="label-lg">Home</a>
+        <a href="#semantic-html" class="mobile-nav-link px-gutter-sm py-2 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low" data-design-text-token="label-lg">Features</a>
+        <a href="#flexbox" class="mobile-nav-link px-gutter-sm py-2 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low" data-design-text-token="label-lg">Layouts</a>
+        <a href="#typography" class="mobile-nav-link px-gutter-sm py-2 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low" data-design-text-token="label-lg">Typography</a>
+        <a href="#code-examples" class="mobile-nav-link px-gutter-sm py-2 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low" data-design-text-token="label-lg">Examples</a>
+        <a href="#flexbox" class="mobile-nav-link mt-gutter-xs inline-flex items-center justify-center px-gutter-md py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg" data-design-text-token="label-lg">Explore Layouts</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="home" class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-section-sm lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-surface-container text-light-primary border border-light-outline-variant font-label text-label-md">
+                <span data-design-text-token="label-md">HTML5 + Flexbox + CSS Grid</span>
+              </span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">Design Better. Structure Smarter.</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Explore modern semantic layouts with flexible, responsive, and accessible styling.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#components" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Explore Components</span>
+              </a>
+
+              <a href="#code-examples" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">View Examples</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Visual Composition: Responsive Website Layout Wireframe -->
+          <div class="lg:col-span-6">
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg shadow-lg">
+              <!-- Browser Chrome -->
+              <div class="flex items-center justify-between pb-gutter-md mb-gutter-md border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-xs" aria-hidden="true">
+                  <span class="w-3 h-3 rounded-full bg-light-outline-variant"></span>
+                  <span class="w-3 h-3 rounded-full bg-light-outline-variant"></span>
+                  <span class="w-3 h-3 rounded-full bg-light-outline-variant"></span>
+                </div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">layoutlab.dev / semantic-grid</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md" data-design-text-token="label-md">12-col Grid</span>
+              </div>
+
+              <!-- Semantic Layout Blueprint -->
+              <div class="flex flex-col gap-gutter-sm">
+                <!-- Header + Nav Bar -->
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">&lt;header&gt;</span>
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="px-2 py-0.5 rounded-sm bg-light-surface-container font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">&lt;nav&gt;</span>
+                    <span class="w-12 h-2 rounded-full bg-light-surface-container-high hidden sm:inline-block"></span>
+                    <span class="w-12 h-2 rounded-full bg-light-primary"></span>
+                  </div>
+                </div>
+
+                <!-- Main + Aside Split -->
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm">
+                  <div class="sm:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">&lt;main&gt;</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">display: grid</span>
+                    </div>
+                    <div class="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">&lt;section&gt;</span>
+                      <div class="grid grid-cols-2 gap-gutter-xs">
+                        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-sm">
+                          <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">&lt;article&gt;</span>
+                        </div>
+                        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-sm">
+                          <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">&lt;article&gt;</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="sm:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">&lt;aside&gt;</span>
+                    <div class="flex flex-col gap-gutter-xs">
+                      <div class="h-2.5 w-full rounded-full bg-light-surface-container"></div>
+                      <div class="h-2.5 w-4/5 rounded-full bg-light-surface-container"></div>
+                      <div class="h-2.5 w-3/5 rounded-full bg-light-surface-container-high"></div>
+                    </div>
+                    <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sidebar Rail</span>
+                  </div>
+                </div>
+
+                <!-- Footer Bar -->
+                <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">&lt;footer&gt;</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Landmark Complete</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Semantic HTML Structure -->
+      <section id="semantic-html" class="bg-light-surface py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Document Architecture</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Semantic HTML Structure</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Meaningful HTML5 landmarks replace generic div soup, giving screen readers, keyboard users, and search crawlers a clear map of every page.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Landmark Explanations (7 Cards) -->
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between">
+                  <code class="font-mono text-mono-md text-light-primary font-semibold" data-design-text-token="mono-md">&lt;header&gt;</code>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Banner</span>
+                </header>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Introduces the page or section with brand identity, headings, and top-level controls.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between">
+                  <code class="font-mono text-mono-md text-light-primary font-semibold" data-design-text-token="mono-md">&lt;nav&gt;</code>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Navigation</span>
+                </header>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Groups major site links and anchor menus so assistive tech can jump directly to them.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between">
+                  <code class="font-mono text-mono-md text-light-primary font-semibold" data-design-text-token="mono-md">&lt;main&gt;</code>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Primary Content</span>
+                </header>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Wraps the dominant, unique content of the document—only one visible main per page.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between">
+                  <code class="font-mono text-mono-md text-light-secondary font-semibold" data-design-text-token="mono-md">&lt;section&gt;</code>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Thematic Group</span>
+                </header>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Organizes related content blocks under a clear heading inside the document outline.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between">
+                  <code class="font-mono text-mono-md text-light-secondary font-semibold" data-design-text-token="mono-md">&lt;article&gt;</code>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Self-Contained</span>
+                </header>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Represents an independent card, post, or widget that makes sense on its own.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between">
+                  <code class="font-mono text-mono-md text-light-secondary font-semibold" data-design-text-token="mono-md">&lt;aside&gt;</code>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Complementary</span>
+                </header>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Holds tangentially related sidebars, callouts, or table-of-contents panels.</p>
+              </article>
+
+              <article class="sm:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-xs">
+                <header class="flex items-center justify-between">
+                  <code class="font-mono text-mono-md text-light-primary font-semibold" data-design-text-token="mono-md">&lt;footer&gt;</code>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Contentinfo</span>
+                </header>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Closes the page or section with copyright notices, resource links, and metadata.</p>
+              </article>
+            </div>
+
+            <!-- Visual HTML Document Structure & Clean Code -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <div class="bg-dark-surface text-dark-on-surface rounded-lg p-gutter-lg border border-dark-outline-variant shadow-md">
+                <div class="flex items-center justify-between pb-gutter-sm mb-gutter-sm border-b border-dark-outline-variant">
+                  <span class="font-mono text-mono-sm text-dark-primary" data-design-text-token="mono-sm">index.html — Semantic Outline</span>
+                  <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">HTML5</span>
+                </div>
+                <pre class="font-mono text-mono-sm overflow-x-auto leading-relaxed"><code>&lt;body&gt;
+  &lt;header&gt;
+    &lt;nav aria-label=&#34;Primary&#34;&gt;...&lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main&gt;
+    &lt;section aria-labelledby=&#34;intro&#34;&gt;
+      &lt;article&gt;...&lt;/article&gt;
+      &lt;aside&gt;...&lt;/aside&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;...&lt;/footer&gt;
+&lt;/body&gt;</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flexbox Layout Demonstration -->
+      <section id="flexbox" class="bg-light-surface-container-lowest py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-light-primary uppercase tracking-wider" data-design-text-token="label-md">One-Dimensional Alignment</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Flexbox Layout Demonstration</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Control horizontal and vertical alignment, wrapping, and spacing in real time. Toggle properties below to inspect how flex containers distribute cards.
+            </p>
+          </div>
+
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-lg">
+            <!-- Interactive Flexbox Controls -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">justify-content</span>
+                <div class="flex flex-wrap gap-gutter-xs" role="group" aria-label="justify-content options">
+                  <button type="button" data-flex-prop="justifyContent" data-flex-val="flex-start" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm transition-colors duration-state-change">flex-start</button>
+                  <button type="button" data-flex-prop="justifyContent" data-flex-val="center" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm transition-colors duration-state-change">center</button>
+                  <button type="button" data-flex-prop="justifyContent" data-flex-val="space-between" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm transition-colors duration-state-change">space-between</button>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">align-items</span>
+                <div class="flex flex-wrap gap-gutter-xs" role="group" aria-label="align-items options">
+                  <button type="button" data-flex-prop="alignItems" data-flex-val="stretch" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm transition-colors duration-state-change">stretch</button>
+                  <button type="button" data-flex-prop="alignItems" data-flex-val="center" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm transition-colors duration-state-change">center</button>
+                  <button type="button" data-flex-prop="alignItems" data-flex-val="flex-end" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm transition-colors duration-state-change">flex-end</button>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">flex-direction &amp; wrap</span>
+                <div class="flex flex-wrap gap-gutter-xs" role="group" aria-label="flex-direction and wrap options">
+                  <button type="button" data-flex-prop="flexDirection" data-flex-val="row" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm transition-colors duration-state-change">row</button>
+                  <button type="button" data-flex-prop="flexDirection" data-flex-val="column" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm transition-colors duration-state-change">column</button>
+                  <button type="button" data-flex-prop="flexWrap" data-flex-val="wrap" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm transition-colors duration-state-change">wrap</button>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">gap</span>
+                <div class="flex flex-wrap gap-gutter-xs" role="group" aria-label="gap options">
+                  <button type="button" data-flex-prop="gap" data-flex-val="8px" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm transition-colors duration-state-change">8px</button>
+                  <button type="button" data-flex-prop="gap" data-flex-val="16px" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm transition-colors duration-state-change">16px</button>
+                  <button type="button" data-flex-prop="gap" data-flex-val="24px" class="flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm transition-colors duration-state-change">24px</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Flexbox Stage -->
+            <div id="flexbox-stage" style="display: flex; justify-content: flex-start; align-items: stretch; flex-direction: row; flex-wrap: wrap; gap: 16px;" class="min-h-48 bg-light-surface-container-lowest border border-dashed border-light-outline-variant rounded-lg p-gutter-lg">
+              <div class="bg-light-surface-container border border-light-outline-variant rounded-md p-gutter-md min-w-40 flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Card 01</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Flex Item A</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Base alignment unit</span>
+              </div>
+              <div class="bg-light-surface-container border border-light-outline-variant rounded-md p-gutter-md min-w-40 flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">Card 02</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Flex Item B</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Taller item to show align-items behavior clearly</span>
+              </div>
+              <div class="bg-light-surface-container border border-light-outline-variant rounded-md p-gutter-md min-w-40 flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Card 03</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Flex Item C</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Responsive wrap</span>
+              </div>
+            </div>
+
+            <!-- Active CSS Readout -->
+            <div class="bg-dark-surface text-dark-on-surface rounded-md px-gutter-md py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+              <code id="flexbox-css-readout" class="font-mono text-mono-sm" data-design-text-token="mono-sm">display: flex; justify-content: flex-start; align-items: stretch; flex-direction: row; flex-wrap: wrap; gap: 16px;</code>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CSS Grid Demonstration -->
+      <section id="grid" class="bg-light-surface py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Two-Dimensional Systems</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">CSS Grid Demonstration</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Switch between two-column, three-column, responsive auto-fit, and named grid-area templates to see rows, columns, and gaps adapt.
+            </p>
+          </div>
+
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-md">
+            <div role="tablist" aria-label="CSS Grid presets" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container border border-light-outline-variant w-fit">
+              <button role="tab" id="tab-grid-two" aria-selected="true" aria-controls="panel-grid-two" tabindex="0" class="grid-tab px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Two-Column</span>
+              </button>
+              <button role="tab" id="tab-grid-three" aria-selected="false" aria-controls="panel-grid-three" tabindex="-1" class="grid-tab px-gutter-md py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Three-Column</span>
+              </button>
+              <button role="tab" id="tab-grid-areas" aria-selected="false" aria-controls="panel-grid-areas" tabindex="-1" class="grid-tab px-gutter-md py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Grid Areas</span>
+              </button>
+              <button role="tab" id="tab-grid-auto" aria-selected="false" aria-controls="panel-grid-auto" tabindex="-1" class="grid-tab px-gutter-md py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Responsive Auto-Fit</span>
+              </button>
+            </div>
+
+            <!-- Panel 1: Two-Column -->
+            <div role="tabpanel" id="panel-grid-two" aria-labelledby="tab-grid-two" tabindex="0" class="grid-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">1fr (Column 1)</span>
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Primary Editorial Track</span>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">1fr (Column 2)</span>
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Supporting Visual Track</span>
+                </div>
+              </div>
+              <div class="bg-dark-surface text-dark-on-surface rounded-md px-gutter-md py-gutter-sm">
+                <code class="font-mono text-mono-sm" data-design-text-token="mono-sm">display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;</code>
+              </div>
+            </div>
+
+            <!-- Panel 2: Three-Column -->
+            <div role="tabpanel" id="panel-grid-three" aria-labelledby="tab-grid-three" tabindex="0" hidden class="grid-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Column 1</span>
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Semantic Markup</span>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">Column 2</span>
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Fluid Tracks</span>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Column 3</span>
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Consistent Gaps</span>
+                </div>
+              </div>
+              <div class="bg-dark-surface text-dark-on-surface rounded-md px-gutter-md py-gutter-sm">
+                <code class="font-mono text-mono-sm" data-design-text-token="mono-sm">display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;</code>
+              </div>
+            </div>
+
+            <!-- Panel 3: Named Grid Areas -->
+            <div role="tabpanel" id="panel-grid-areas" aria-labelledby="tab-grid-areas" tabindex="0" hidden class="grid-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-sm">
+                <div class="md:col-span-4 bg-light-surface-container border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">grid-area: header</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Full Span</span>
+                </div>
+                <div class="md:col-span-1 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md min-h-32 flex flex-col justify-between">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">grid-area: sidebar</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1fr rail</span>
+                </div>
+                <div class="md:col-span-3 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md min-h-32 flex flex-col justify-between">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">grid-area: content</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">3fr main workspace</span>
+                </div>
+                <div class="md:col-span-4 bg-light-surface-container border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">grid-area: footer</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Bottom Row</span>
+                </div>
+              </div>
+              <div class="bg-dark-surface text-dark-on-surface rounded-md px-gutter-md py-gutter-sm">
+                <code class="font-mono text-mono-sm" data-design-text-token="mono-sm">grid-template-areas: &#34;header header&#34; &#34;sidebar content&#34; &#34;footer footer&#34;; grid-template-rows: auto 1fr auto;</code>
+              </div>
+            </div>
+
+            <!-- Panel 4: Responsive Auto-Fit -->
+            <div role="tabpanel" id="panel-grid-auto" aria-labelledby="tab-grid-auto" tabindex="0" hidden class="grid-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="grid gap-gutter-md" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">minmax(220px, 1fr)</span>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">Auto-wraps without breakpoints.</p>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">minmax(220px, 1fr)</span>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">Expands to fill remaining space.</p>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md">
+                  <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">minmax(220px, 1fr)</span>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">Equal-height row tracks.</p>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md">
+                  <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">minmax(220px, 1fr)</span>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">Clean mobile fallback.</p>
+                </div>
+              </div>
+              <div class="bg-dark-surface text-dark-on-surface rounded-md px-gutter-md py-gutter-sm">
+                <code class="font-mono text-mono-sm" data-design-text-token="mono-sm">display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Typography Showcase -->
+      <section id="typography" class="bg-light-surface-container-lowest py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-light-primary uppercase tracking-wider" data-design-text-token="label-md">Type Scale &amp; Readability</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Typography Showcase</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Red Hat Text anchors geometric headings, Instrument Sans keeps body copy effortless to scan, and Source Code Pro renders crisp code examples.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+            <!-- Heading Hierarchy Specimen -->
+            <div class="lg:col-span-7 bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+                <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">H1 · Red Hat Text · 56px / 700 · -1px</span>
+                <p class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface" data-design-text-token="display-lg">Display Heading</p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+                <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">H2 · Red Hat Text · 32px / 700 · -0.5px</span>
+                <p class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Section Headline</p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+                <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">H3 · Red Hat Text · 24px / 600 · -0.25px</span>
+                <p class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Subsection Title</p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">Body · Instrument Sans · 18px / 400 · 1.55 line-height</span>
+                <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+                  Well-proportioned line lengths (55–70 characters) and generous line heights reduce eye fatigue and establish instant visual rhythm.
+                </p>
+              </div>
+            </div>
+
+            <!-- Font Pairing & Readability Card -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Font Pairing System</h3>
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+                    <div>
+                      <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Red Hat Text</p>
+                      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Headings &amp; Display</p>
+                    </div>
+                    <span class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Aa</span>
+                  </div>
+                  <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+                    <div>
+                      <p class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Instrument Sans</p>
+                      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Body &amp; UI Controls</p>
+                    </div>
+                    <span class="font-body text-headline-md text-light-secondary" data-design-text-token="headline-md">Aa</span>
+                  </div>
+                  <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+                    <div>
+                      <p class="font-mono text-title-md text-light-on-surface" data-design-text-token="title-md">Source Code Pro</p>
+                      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">HTML &amp; CSS Snippets</p>
+                    </div>
+                    <span class="font-mono text-headline-md text-light-primary" data-design-text-token="headline-md">&lt;/&gt;</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Responsive Layout Gallery -->
+      <section id="responsive-gallery" class="bg-light-surface py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Adaptive Breakpoints</span>
+              <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Responsive Layout Gallery</h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Preview how Flexbox navigation and CSS Grid card rows reflow across desktop, tablet, and mobile viewports.
+              </p>
+            </div>
+
+            <div role="tablist" aria-label="Responsive viewport switcher" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container border border-light-outline-variant w-fit">
+              <button type="button" role="tab" data-viewport="desktop" aria-selected="true" class="vp-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">desktop_windows</span>
+                <span data-design-text-token="label-lg">Desktop</span>
+              </button>
+              <button type="button" role="tab" data-viewport="tablet" aria-selected="false" class="vp-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">tablet_mac</span>
+                <span data-design-text-token="label-lg">Tablet</span>
+              </button>
+              <button type="button" role="tab" data-viewport="mobile" aria-selected="false" class="vp-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">smartphone</span>
+                <span data-design-text-token="label-lg">Mobile</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Responsive Preview Frame -->
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col items-center gap-gutter-md">
+            <div class="w-full flex items-center justify-between">
+              <span id="vp-label" class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Viewport: 1280px (3-Column Grid + Inline Nav)</span>
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Mobile-first CSS</span>
+            </div>
+
+            <div id="vp-frame" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-md transition-all duration-surface-enter">
+              <!-- Sample Mini Header -->
+              <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Sample App</span>
+                <div id="vp-nav" class="flex items-center gap-gutter-md">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Overview</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Analytics</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">Action</span>
+                </div>
+              </div>
+
+              <!-- Sample Grid Cards -->
+              <div id="vp-grid" class="grid grid-cols-3 gap-gutter-md">
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Metric 01</span>
+                  <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">99.4%</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Accessibility score</span>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Metric 02</span>
+                  <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">16px</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Base grid gutter</span>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Metric 03</span>
+                  <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">3 Views</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Fluid breakpoints</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Component Showcase -->
+      <section id="components" class="bg-light-surface-container-lowest py-section-sm lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-light-primary uppercase tracking-wider" data-design-text-token="label-md">Reusable Patterns</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Component Showcase</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Every button, card, testimonial, and navigation bar shares one spacing scale and contrast-verified color system.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Buttons Showcase Card -->
+            <article class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Action Buttons</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">Primary, secondary, and icon-paired triggers with focus rings.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <button type="button" class="px-gutter-md py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Primary</span>
+                </button>
+                <button type="button" class="px-gutter-md py-2 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Secondary</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Feature Card Showcase -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="w-fit px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md" data-design-text-token="label-md">Feature Card</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Subgrid Card Alignment</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">
+                Headers, descriptions, and action footers stay aligned across sibling cards in every row.
+              </p>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">items-stretch</span>
+                <a href="#grid" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">View Grid</a>
+              </footer>
+            </article>
+
+            <!-- Testimonial Card Showcase -->
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                &#34;Switching our marketing pages to semantic landmarks and CSS Grid cut our layout CSS in half while improving keyboard navigation.&#34;
+              </p>
+              <footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md" aria-hidden="true">ER</div>
+                <div>
+                  <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Elena Rostova</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Staff Frontend Engineer</p>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Code Examples with Copy-to-Clipboard -->
+      <section id="code-examples" class="bg-light-surface py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Production Snippets</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Code Examples</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Copy clean, maintainable semantic HTML5 and modern CSS patterns directly into your project.
+            </p>
+          </div>
+
+          <div class="bg-dark-surface text-dark-on-surface rounded-xl border border-dark-outline-variant shadow-lg overflow-hidden">
+            <!-- Code Tabs & Copy Button -->
+            <div class="bg-dark-surface-container-low px-gutter-lg py-gutter-md border-b border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div role="tablist" aria-label="Code snippet selector" class="flex flex-wrap items-center gap-gutter-xs">
+                <button type="button" role="tab" data-code-tab="html" aria-selected="true" class="code-tab px-gutter-md py-1.5 rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change">Semantic HTML5</button>
+                <button type="button" role="tab" data-code-tab="flexbox" aria-selected="false" class="code-tab px-gutter-md py-1.5 rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">Flexbox Cards</button>
+                <button type="button" role="tab" data-code-tab="grid" aria-selected="false" class="code-tab px-gutter-md py-1.5 rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change">CSS Grid Areas</button>
+              </div>
+
+              <button id="copy-code-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-sm bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:border-dark-primary font-label text-label-md transition-colors duration-state-change">
+                <span id="copy-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span id="copy-label" data-design-text-token="label-md">Copy Code</span>
+              </button>
+            </div>
+
+            <!-- Code Content -->
+            <div class="p-gutter-lg overflow-x-auto">
+              <pre id="code-block-display" class="font-mono text-mono-md leading-relaxed"><code>&lt;header class=&#34;site-header&#34;&gt;
+  &lt;a href=&#34;/&#34; class=&#34;brand&#34;&gt;LayoutLab&lt;/a&gt;
+  &lt;nav aria-label=&#34;Primary Navigation&#34;&gt;
+    &lt;a href=&#34;#features&#34;&gt;Features&lt;/a&gt;
+    &lt;a href=&#34;#layouts&#34;&gt;Layouts&lt;/a&gt;
+    &lt;a href=&#34;#examples&#34;&gt;Examples&lt;/a&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+  &lt;section aria-labelledby=&#34;hero-title&#34;&gt;
+    &lt;h1 id=&#34;hero-title&#34;&gt;Design Better. Structure Smarter.&lt;/h1&gt;
+    &lt;article&gt;...&lt;/article&gt;
+    &lt;aside&gt;...&lt;/aside&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="#004AC6"></rect>
+              <rect x="6" y="7" width="20" height="5" rx="2" fill="#FFFFFF"></rect>
+              <rect x="6" y="14" width="9" height="11" rx="2" fill="#B4C5FF"></rect>
+              <rect x="17" y="14" width="9" height="11" rx="2" fill="#8A4CFC"></rect>
+            </svg>
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">LayoutLab</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-sm" data-design-text-token="body-md">
+            Semantic HTML5 structure, modern CSS Flexbox &amp; Grid demonstrations, and accessible typography patterns for frontend teams.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Quick Links</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li><a href="#home" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Home</a></li>
+            <li><a href="#semantic-html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Semantic HTML</a></li>
+            <li><a href="#flexbox" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Flexbox &amp; Grid</a></li>
+            <li><a href="#typography" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Typography</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Resources</h3>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li><a href="#responsive-gallery" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Responsive Breakpoint Gallery</a></li>
+            <li><a href="#components" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Component Showcase</a></li>
+            <li><a href="#code-examples" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Copyable Code Snippets</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 LayoutLab – Semantic Layouts &amp; Styling. All rights reserved.</p>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Built with Semantic HTML5 &amp; Modern CSS</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Mobile navigation toggle
+    const menuToggle = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-nav-menu');
+    const menuIcon = document.getElementById('mobile-menu-icon');
+
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+        mobileMenu.hidden = isExpanded;
+        menuIcon.textContent = isExpanded ? 'menu' : 'close';
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          mobileMenu.hidden = true;
+          menuIcon.textContent = 'menu';
+        });
+      });
+    }
+
+    // Flexbox interactive controls
+    const flexStage = document.getElementById('flexbox-stage');
+    const flexReadout = document.getElementById('flexbox-css-readout');
+    const flexState = {
+      justifyContent: 'flex-start',
+      alignItems: 'stretch',
+      flexDirection: 'row',
+      flexWrap: 'wrap',
+      gap: '16px'
+    };
+
+    document.querySelectorAll('.flex-ctrl').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const prop = btn.getAttribute('data-flex-prop');
+        const val = btn.getAttribute('data-flex-val');
+        if (!prop || !val) return;
+
+        if (prop === 'flexWrap') {
+          flexState.flexWrap = flexState.flexWrap === 'wrap' ? 'nowrap' : 'wrap';
+          btn.textContent = flexState.flexWrap;
+        } else {
+          flexState[prop] = val;
+          document.querySelectorAll(`.flex-ctrl[data-flex-prop="${prop}"]`).forEach((sibling) => {
+            const active = sibling === btn;
+            sibling.className = active
+              ? 'flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm transition-colors duration-state-change'
+              : 'flex-ctrl px-2.5 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm transition-colors duration-state-change';
+          });
+        }
+
+        flexStage.style.justifyContent = flexState.justifyContent;
+        flexStage.style.alignItems = flexState.alignItems;
+        flexStage.style.flexDirection = flexState.flexDirection;
+        flexStage.style.flexWrap = flexState.flexWrap;
+        flexStage.style.gap = flexState.gap;
+
+        flexReadout.textContent = `display: flex; justify-content: ${flexState.justifyContent}; align-items: ${flexState.alignItems}; flex-direction: ${flexState.flexDirection}; flex-wrap: ${flexState.flexWrap}; gap: ${flexState.gap};`;
+      });
+    });
+
+    // CSS Grid interactive tabs
+    const gridTabs = document.querySelectorAll('.grid-tab');
+    const gridPanels = document.querySelectorAll('.grid-panel');
+
+    gridTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const targetId = tab.getAttribute('aria-controls');
+        gridTabs.forEach((t) => {
+          const isSelected = t === tab;
+          t.setAttribute('aria-selected', String(isSelected));
+          t.setAttribute('tabindex', isSelected ? '0' : '-1');
+          t.className = isSelected
+            ? 'grid-tab px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-lg transition-colors duration-state-change ease-state-change'
+            : 'grid-tab px-gutter-md py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change';
+        });
+
+        gridPanels.forEach((panel) => {
+          panel.hidden = panel.id !== targetId;
+        });
+      });
+    });
+
+    // Responsive Layout Gallery switcher
+    const vpTabs = document.querySelectorAll('.vp-tab');
+    const vpFrame = document.getElementById('vp-frame');
+    const vpGrid = document.getElementById('vp-grid');
+    const vpLabel = document.getElementById('vp-label');
+    const vpNav = document.getElementById('vp-nav');
+
+    vpTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const vp = tab.getAttribute('data-viewport');
+        vpTabs.forEach((t) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', String(active));
+          t.className = active
+            ? 'vp-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-lg transition-colors duration-state-change'
+            : 'vp-tab inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change';
+        });
+
+        if (vp === 'desktop') {
+          vpFrame.style.maxWidth = '100%';
+          vpGrid.className = 'grid grid-cols-3 gap-gutter-md';
+          vpNav.className = 'flex items-center gap-gutter-md';
+          vpLabel.textContent = 'Viewport: 1280px (3-Column Grid + Inline Nav)';
+        } else if (vp === 'tablet') {
+          vpFrame.style.maxWidth = '720px';
+          vpGrid.className = 'grid grid-cols-2 gap-gutter-md';
+          vpNav.className = 'flex items-center gap-gutter-sm';
+          vpLabel.textContent = 'Viewport: 768px (2-Column Grid + Compact Nav)';
+        } else {
+          vpFrame.style.maxWidth = '360px';
+          vpGrid.className = 'grid grid-cols-1 gap-gutter-sm';
+          vpNav.className = 'flex items-center gap-gutter-xs';
+          vpLabel.textContent = 'Viewport: 390px (1-Column Stacked Layout)';
+        }
+      });
+    });
+
+    // Code Examples tabs + Copy to Clipboard
+    const codeSnippets = {
+      html: `<header class="site-header">
+  <a href="/" class="brand">LayoutLab</a>
+  <nav aria-label="Primary Navigation">
+    <a href="#features">Features</a>
+    <a href="#layouts">Layouts</a>
+    <a href="#examples">Examples</a>
+  </nav>
+</header>
+
+<main>
+  <section aria-labelledby="hero-title">
+    <h1 id="hero-title">Design Better. Structure Smarter.</h1>
+    <article>...</article>
+    <aside>...</aside>
+  </section>
+</main>`,
+      flexbox: `.card-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.card-row > article {
+  flex: 1 1 280px;
+}`,
+      grid: `.page-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "aside  main"
+    "footer footer";
+  gap: 24px;
+}`
+    };
+
+    const codeDisplay = document.getElementById('code-block-display');
+    const codeTabs = document.querySelectorAll('.code-tab');
+    let activeCodeKey = 'html';
+
+    codeTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activeCodeKey = tab.getAttribute('data-code-tab') || 'html';
+        codeTabs.forEach((t) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', String(active));
+          t.className = active
+            ? 'code-tab px-gutter-md py-1.5 rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change'
+            : 'code-tab px-gutter-md py-1.5 rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change';
+        });
+        codeDisplay.querySelector('code').textContent = codeSnippets[activeCodeKey];
+      });
+    });
+
+    const copyBtn = document.getElementById('copy-code-btn');
+    const copyLabel = document.getElementById('copy-label');
+    const copyIcon = document.getElementById('copy-icon');
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        const text = codeSnippets[activeCodeKey];
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(() => {});
+        }
+        copyLabel.textContent = 'Copied!';
+        copyIcon.textContent = 'check';
+        setTimeout(() => {
+          copyLabel.textContent = 'Copy Code';
+          copyIcon.textContent = 'content_copy';
+        }, 1800);
+      });
+    }
+  </script>
+
+
+</body></html>

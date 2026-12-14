@@ -1,0 +1,6 @@
+{
+  "name": "LayoutLab",
+  "description": "Explore modern semantic HTML5 layouts, interactive Flexbox and CSS Grid demonstrations, typography scales, and accessible styling patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
